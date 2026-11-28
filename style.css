@@ -576,6 +576,24 @@ footer p { margin-top: 0.2em; }
 .pause-filigrane h2 { margin: 0 0 6px; padding: 0; border: 0; color: #fff; font-size: 1.25em; }
 .pause-filigrane p { margin: 0 0 9px; }
 .pause-filigrane a { color: #fff; font-weight: 600; }
+/* La croix reste visible en haut à droite quand l'encart défile. */
+.pause-fermer {
+    position: sticky;
+    top: 0;
+    float: right;
+    width: 44px;
+    height: 44px;
+    margin: -6px -10px 0 8px;
+    padding: 0;
+    font: 30px/1 var(--texte);
+    color: #fff;
+    background: rgba(176, 28, 28, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 6px;
+    cursor: pointer;
+}
+.pause-fermer:hover { background: rgb(135, 18, 18); }
+.pause-fermer:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 /* Sur la page d'erreur, le même texte est déjà dans la page. */
 .page-pause .pause-filigrane { display: none; }
 

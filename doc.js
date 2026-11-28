@@ -39,6 +39,14 @@
             "Ces inquiétudes sont légitimes, et nous pensons qu’elles méritent d’être discutées ensemble.</p>" +
             "<p>Pour laisser la place au débat et à la discussion, l’application n’est donc plus téléchargeable pour le moment.</p>" +
             "<p>Vous souhaitez <a href=\"mailto:abbasp.asso@gmail.com?subject=%5BLe%20Biais%5D\">participer à cette discussion ? Écrivez-nous</a>.</p>";
+        // La fermeture n'est pas retenue : l'encart revient à chaque chargement de page.
+        var croix = document.createElement("button");
+        croix.type = "button";
+        croix.className = "pause-fermer";
+        croix.setAttribute("aria-label", "Fermer l’annonce");
+        croix.textContent = "×";
+        croix.addEventListener("click", function () { encart.remove(); });
+        encart.insertBefore(croix, encart.firstChild);
         document.body.appendChild(encart);
     }
     if (document.readyState === "loading" || !document.readyState) document.addEventListener("DOMContentLoaded", poser);
