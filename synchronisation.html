@@ -94,9 +94,22 @@
         <li><strong>Inviter un appareil</strong> — <span class="ui">Afficher QR</span> ou <span class="ui">Partager le lien</span> (<code>lebiais://…</code>). Sur l'autre appareil : <span class="ui">Scanner pour rejoindre</span> ou <span class="ui">Coller un lien</span>.</li>
         <li><strong>Chiffrement</strong> — les données sont chiffrées sur votre appareil (AES-256-GCM) avec une clé tirée du secret du projet, qui ne quitte jamais vos appareils. Ni nous ni l'hébergeur ne pouvons les lire ; même les noms de fichiers sont masqués.</li>
         <li><strong>Conservation en ligne</strong> — le serveur n'est qu'un relais : chaque fichier y est effacé automatiquement après la durée choisie, de 1 à 60 jours (30 par défaut).</li>
-        <li><strong>État</strong> — les paramètres affichent le dernier passage, réussi ou non, et la liste des derniers fichiers synchronisés. Le pictogramme de synchronisation de l'accueil force une synchronisation.</li>
-        <li><span class="ui">Dissocier ce projet du Cloud</span> retire votre appareil ; le dernier appareil à partir efface toutes les données en ligne du projet.</li>
+        <li><strong>État</strong> — le pictogramme de synchronisation de l'accueil (et de la barre du haut sur tablette couchée et au poste) <a href="#etat-synchro">dit où en est la synchronisation</a> ; les paramètres affichent le dernier passage, réussi ou non, et la liste des derniers fichiers synchronisés.</li>
+        <li><span class="ui">Dissocier ce projet du Cloud</span> retire votre appareil ; le dernier appareil à partir efface toutes les données en ligne du projet. Une confirmation précède : pour revenir, il faudra le lien d'appairage, donc gardez-le avant de dissocier.</li>
     </ul>
+    <h3 id="etat-synchro">Lire l'état de la synchronisation</h3>
+    <p>Quand la synchronisation Cloud est activée, le pictogramme est une <strong>chaîne dessinée au feutre</strong> ; son dessin change selon cinq états. Le toucher ouvre une feuille <span class="ui">Synchronisation</span> qui écrit l'état en une phrase, avec la dernière passe réussie. <span class="ui">Synchroniser maintenant</span> y lance une passe (grisé pendant qu'une passe tourne), <span class="ui">Paramètres</span> mène au bloc de synchronisation des paramètres, <span class="ui">Fermer</span> referme. Pour forcer une passe sans rien ouvrir : l'appui long au doigt, ou le clic droit à la souris.</p>
+    <div class="table-wrap">
+    <table>
+        <tr><th>État</th><th>Ce que dit la feuille</th></tr>
+        <tr><td>À jour</td><td>« À jour depuis 14 h 02. » (ou « Pas encore synchronisé. » tant qu'aucune passe n'est connue).</td></tr>
+        <tr><td>En attente</td><td>« 3 fichiers attendent d'être envoyés. » (ou « 1 fichier attend d'être envoyé. »), suivi de « Ils partiront à la prochaine passe. ».</td></tr>
+        <tr><td>En cours</td><td>« Synchronisation en cours… » — le pictogramme tourne.</td></tr>
+        <tr><td>Sans réseau</td><td>« Pas de réseau depuis… », puis « Vos saisies restent sur l'appareil ; elles partiront à la prochaine passe. ». Ce n'est pas un échec : rien n'est perdu, tout partira au retour du réseau.</td></tr>
+        <tr><td>En échec</td><td>La cause est dite. <em>Relais injoignable</em> : « Le relais ne répond pas depuis… » et « Le réseau est là, le relais non. La prochaine passe réessaiera. » <em>Relais plein</em> : « Le relais est plein. », avec le message du serveur. <em>Appareil refusé</em> : « Le relais a refusé cet appareil. » et « Rejoignez de nouveau le projet. » <em>Données illisibles</em> : « Des données reçues sont illisibles. » et « Un autre appareil n'a peut-être pas la même clé. » <em>Autre cause</em> : « La dernière synchronisation a échoué. », avec le détail brut, à recopier si vous signalez un bug.</td></tr>
+    </table>
+    </div>
+    <p>La feuille précise aussi, en petit, la dernière passe réussie (« aujourd'hui à… », « hier à… ») et, pour un échec, depuis quand il dure.</p>
     <h3 id="sans-cloud">Ce qui sort même sans synchronisation Cloud</h3>
     <p>Quelques échanges avec le serveur ont lieu dans tous les cas, que la synchronisation Cloud du projet soit activée ou non. Quand elle est désactivée, ce sont les <strong>seules</strong> données qui quittent l'appareil :</p>
     <ul>
@@ -121,6 +134,7 @@
         <li><span class="ui">Gérer les projets</span> retrouve d'anciens projets et permet d'en supprimer un — définitivement, avec ses photos et ses cartes hors ligne.</li>
     </ul>
     <p>On ne change pas de projet pendant une garde en cours : il faut d'abord la clôturer.</p>
+    <p>Supprimer un projet, comme supprimer un fichier de sauvegarde, reste une confirmation : <a href="premiers-pas.html#annuler">le bandeau Annuler</a> n'existe que pour ce qui se rend.</p>
 
     <h2 id="reglages">Les autres réglages</h2>
     <div class="table-wrap">
@@ -128,6 +142,9 @@
         <tr><th>Réglage</th><th>Effet</th></tr>
         <tr><td>Votre nom ou pseudo</td><td>Signe vos saisies.</td></tr>
         <tr><td>Afficher la garde et le chantier en cours</td><td>Notification permanente pendant une garde ou un chantier.</td></tr>
+        <tr><td><span class="ui">Interface</span> › Hauteur des cachets</td><td>Petit, Moyen ou Grand : la hauteur de tous les cachets, les boutons à carré de couleur. Un aperçu montre le choix.</td></tr>
+        <tr><td><span class="ui">Interface</span> › Carte : taille des tuiles</td><td>1,0, 1,5 ou 2,0 : la <a href="paturage.html#carte-lisible">carte se lit mieux au soleil</a>, avec un peu moins de détail.</td></tr>
+        <tr><td><span class="ui">Interface</span> › Chercher dans le carnet</td><td>Champ ou Loupe : <a href="premiers-pas.html#recherche">comment la recherche</a> se présente sur l'accueil et dans la barre du haut.</td></tr>
         <tr><td>L'agnelage modifie le compte total du troupeau</td><td>Les naissances s'ajoutent, ou non, à l'effectif théorique.</td></tr>
         <tr><td>Soins à faire — délai de suppression automatique</td><td>Les fiches plus anciennes que ce nombre de jours sont supprimées.</td></tr>
         <tr><td><a href="paturage.html#horsligne">Cartes hors ligne</a></td><td>Emporter les fonds de carte de vos quartiers.</td></tr>

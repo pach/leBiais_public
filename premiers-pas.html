@@ -51,6 +51,8 @@
                 <li><a href="#projet">Un projet = un pâturage</a></li>
                 <li><a href="#especes">Espèces et marques</a></li>
                 <li><a href="#accueil">L'écran d'accueil</a></li>
+                <li><a href="#recherche">Chercher dans le carnet</a></li>
+                <li><a href="#annuler">Supprimer, puis annuler</a></li>
                 <li><a href="#principes">Quelques principes valables partout</a></li>
                 <li><a href="#ecrans">Téléphone, tablette, poste de bureau</a></li>
             </ul>
@@ -80,7 +82,8 @@
         <li><strong>En cours</strong> — une garde ou un chantier ouvert s'affiche en tête ; un appui y ramène.</li>
         <li><strong>À venir</strong> — les prochains événements et repos du <a href="suivi.html#calendrier">calendrier</a>.</li>
         <li><strong>Notes épinglées</strong> — les notes (et notes de chiens) marquées « Épingler sur l'accueil ».</li>
-        <li><strong>État de la synchronisation</strong> — quand le Cloud est activé : un pictogramme de chaînon lié si tout est à jour, de chaînon rompu s'il reste des changements à envoyer ou si le dernier passage a échoué. Un appui force une synchronisation.</li>
+        <li><strong>État de la synchronisation</strong> — quand le Cloud est activé : une chaîne au feutre dont le dessin dit l'état en cinq cas (à jour, en attente, en cours, sans réseau, en échec). Un appui ouvre une feuille qui l'explique en une phrase ; l'appui long au doigt ou le clic droit à la souris forcent une passe tout de suite. Le détail est <a href="synchronisation.html#etat-synchro">à la page Partage &amp; paramètres</a>.</li>
+        <li><strong>Recherche</strong> — un champ sous le nom de l'alpage, ou une loupe en haut à droite, au choix : voir <a href="#recherche">Chercher dans le carnet</a>.</li>
         <li><strong>Réglages</strong> (le pictogramme à curseurs, en haut à droite) ouvre les <a href="synchronisation.html">paramètres</a> ; le numéro de version est affiché à côté du logo.</li>
     </ul>
     <div class="table-wrap">
@@ -109,9 +112,29 @@
         <figcaption>L'accueil sur téléphone, de jour puis de nuit. Les captures de cette documentation montrent un alpage d'exemple.</figcaption>
     </figure>
 
+    <h2 id="recherche">Chercher dans le carnet</h2>
+    <p>Une seule recherche couvre tout le projet : bêtes (avec leur marque ou sans), soins, agnelages, notes, contacts, quartiers, équipements, chiens, documents, gardes et chantiers. Elle ignore les accents et les majuscules, et tous les mots tapés doivent se trouver dans la même fiche.</p>
+    <ul>
+        <li><strong>Où la trouver.</strong> Sur l'accueil, un champ <span class="ui">Chercher dans le carnet…</span> sous le nom de l'alpage. Dans <span class="ui">Réglages › Interface › Chercher dans le carnet</span>, on peut préférer une <strong>loupe</strong>, posée en haut à droite près de l'icône des réglages. Sur une tablette couchée et sur le poste de bureau, le champ (ou la loupe) se trouve dans la barre du haut ; au poste, ⌘F (Mac) ou Ctrl+F (ailleurs) y mène dans les deux cas. C'est un réglage de l'appareil.</li>
+        <li><strong>Les résultats</strong> sont groupés par catégorie, chacune avec ses trois premières fiches ; les <strong>chantiers</strong> ont leur propre groupe, à part des gardes.</li>
+        <li><strong>Toutes les fiches d'une catégorie.</strong> Quand elle en compte plus d'une, toucher le <strong>nombre</strong> écrit à côté de son nom (ou le lien <span class="ui">Voir les 12 soins ›</span>) les ouvre toutes ; <span class="ui">‹ Tous les résultats</span> revient aux groupes.</li>
+        <li><strong>Ouvrir une fiche</strong> mène à la fiche elle-même ; en revenant, on retrouve la saisie, les résultats et sa place. Au poste, toucher le champ de la reliure (ou ⌘F / Ctrl+F) ramène de même à la recherche en cours.</li>
+        <li>Au clavier, les flèches choisissent une ligne, Entrée l'ouvre, Échap referme la catégorie ouverte, puis quitte la recherche.</li>
+    </ul>
+    <p>Les recherches propres à chaque écran (historique, notes, soins…) restent là où elles étaient.</p>
+
+    <h2 id="annuler">Supprimer, puis annuler</h2>
+    <p>Supprimer ne demande presque plus de confirmation : la suppression se fait, et un bandeau <span class="ui">ANNULER</span> apparaît <strong>en bas de l'écran</strong>, au-dessus de la barre du système, pendant <strong>8 secondes</strong>. Ce qui est posé en bas remonte d'autant, rien n'est couvert. Un appui sur <span class="ui">ANNULER</span> rend la fiche, avec ce qui allait avec (une garde et ses événements, un quartier et ses sous-quartiers). Le bandeau vous suit si vous changez d'écran, et il s'affiche aussi par-dessus les feuilles ouvertes.</p>
+    <ul>
+        <li><strong>Au poste de bureau</strong>, ⌘Z (Mac) ou Ctrl+Z (ailleurs) annule la dernière suppression, y compris depuis une feuille ou la visionneuse de médias ; le bandeau écrit alors le raccourci. Dans un champ de saisie, le même raccourci garde son sens habituel et défait la frappe.</li>
+        <li><strong>Ce qui passe par le bandeau</strong> : gardes et leurs événements, chantiers et leurs notes, notes, contacts, documents, chiens et leurs notes, événements du calendrier, quartiers, sous-quartiers, équipements, défens, parcs de filets, produits de la pharmacie, fiches maladies, soins, marquages, marques, décès, arrivées, départs, comptages et naissances du troupeau, bêtes remarquables et bêtes égarées.</li>
+        <li><strong>Ce qui reste une confirmation</strong>, parce que cela ne se défait pas : supprimer un projet entier, supprimer un fichier de sauvegarde, supprimer les cartes hors ligne rapatriées, supprimer la note d'un équipement, et <span class="ui">Dissocier ce projet du Cloud</span> (la confirmation rappelle qu'il faudra le lien d'appairage pour revenir).</li>
+    </ul>
+    <div class="tip"><p>Le bandeau n'annule que la dernière suppression : en supprimer une autre le remplace, et la précédente devient définitive.</p></div>
+
     <h2 id="principes">Quelques principes valables partout</h2>
     <ul>
-        <li><strong>Tout se corrige après coup.</strong> Chaque saisie peut être rouverte, complétée par des remarques et des photos, ou supprimée.</li>
+        <li><strong>Tout se corrige après coup.</strong> Chaque saisie peut être rouverte, complétée par des remarques et des photos, ou supprimée — et une suppression se <a href="#annuler">rend pendant 8 secondes</a>.</li>
         <li><strong>Photos.</strong> La plupart des formulaires proposent <span class="ui">Photo</span> (appareil photo) et <span class="ui">Galerie</span>.</li>
         <li><strong>Jour et nuit.</strong> Dans les paramètres, la rubrique <span class="ui">Interface</span> propose <span class="ui">Comme l'appareil</span>, <span class="ui">Jour</span> et <span class="ui">Nuit</span>. C'est un réglage de l'appareil, pas du projet : on peut lire le carnet de nuit dans la cabane sans l'imposer à son binôme.</li>
         <li><strong>Chacun ses sessions.</strong> Une garde ou un chantier créé par quelqu'un d'autre se consulte, mais ne se modifie pas depuis votre appareil.</li>
