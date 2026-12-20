@@ -49,8 +49,8 @@
             <strong>Sur cette page</strong>
             <ul>
                 <li><a href="#quartiers">Quartiers et sous-quartiers</a></li>
-                <li><a href="#ressources">Ressources</a></li>
                 <li><a href="#equipements">Équipements</a></li>
+                <li><a href="#ressources">Ressources</a></li>
                 <li><a href="#defens">Zones de défens</a></li>
                 <li><a href="#carte">La carte</a></li>
                 <li><a href="#horsligne">Cartes hors ligne</a></li>
@@ -76,15 +76,6 @@
         <figcaption>Les quartiers sur téléphone, puis sur tablette et sur le poste de bureau, où la fiche du quartier détaille ses sous-quartiers.</figcaption>
     </figure>
 
-    <h2 id="ressources">Ressources</h2>
-    <p>L'onglet <span class="ui">Ressources</span> réunit ce que la nature offre et les lieux qu'on nomme. Il y en a de deux sortes, mêlées dans la même liste :</p>
-    <ul>
-        <li>celles qu'on <strong>place</strong> d'un point — point d'eau, source, couchade, lieu de chôme, abri, point réseau, point caractéristique ;</li>
-        <li>celles qu'on <strong>dessine</strong> d'un trait — les <strong>cours d'eau</strong> et les <strong>parages naturels</strong>, ces endroits que les brebis ne franchissent pas.</li>
-    </ul>
-    <p><span class="ui">+ Ajouter une ressource</span> demande d'abord le type : il ouvre la fiche à remplir pour une ressource à placer, la carte pour une ressource à dessiner. La liste se filtre par quartier et par type.</p>
-    <p>Une ressource dessinée porte un type, un nom, un quartier (proposé d'après le tracé), des remarques et des photos ; seul le type est obligatoire. Un parage naturel peut se préciser : barre rocheuse, ravin, torrent, ou <span class="ui">Autre…</span> avec vos mots. Depuis sa fiche, <span class="ui">Voir sur la carte</span> y mène et <span class="ui">Modifier le tracé</span> rouvre le dessin (voir <a href="#carte-ressource">Dessiner une ressource</a>).</p>
-
     <h2 id="equipements">Équipements</h2>
     <p>L'onglet <span class="ui">Équipements</span> garde ce qui est fait de main d'homme — où le trouver, et dans quel état :</p>
     <ul>
@@ -100,6 +91,15 @@
         <li>des <strong>notes liées</strong> de trois sortes : texte, liste à cocher, ou <strong>inventaire</strong> (objets et quantités — utile pour l'état des lieux d'une cabane).</li>
     </ul>
     <p>La liste se filtre par catégorie, par état et par quartier.</p>
+
+    <h2 id="ressources">Ressources</h2>
+    <p>L'onglet <span class="ui">Ressources</span> réunit ce que la nature offre et les lieux qu'on nomme. Il y en a de deux sortes, mêlées dans la même liste :</p>
+    <ul>
+        <li>celles qu'on <strong>place</strong> d'un point — point d'eau, source, couchade, lieu de chôme, abri, point réseau, point caractéristique ;</li>
+        <li>celles qu'on <strong>dessine</strong> d'un trait — les <strong>cours d'eau</strong> et les <strong>parages naturels</strong>, ces endroits que les brebis ne franchissent pas.</li>
+    </ul>
+    <p><span class="ui">+ Ajouter une ressource</span> demande d'abord le type, puis ouvre le formulaire déjà rempli de ce type. C'est le même que pour un <a href="#equipements">équipement</a> : nom, quartier, état, remarques, consignes, photos, et des notes liées sur la fiche. La liste se filtre par quartier et par type.</p>
+    <p>Une seule différence : une ressource qui se place porte le bouton <span class="ui">Placer sur la carte</span>, un cours d'eau ou un parage naturel <span class="ui">Dessiner sur la carte</span>. Un parage naturel peut aussi se préciser : barre rocheuse, ravin, torrent, ou <span class="ui">Autre…</span> avec vos mots. La fiche dit si le tracé est fait, et un appui sur cette ligne ouvre le dessin ; <span class="ui">Voir sur la carte</span> y mène (voir <a href="#carte-ressource">Dessiner une ressource</a>).</p>
 
     <h2 id="defens">Zones de défens</h2>
     <p>Un <strong>défens</strong> est une zone où le troupeau ne doit pas aller : une plantation, un captage, une combe où nichent les tétras. Il se trace librement sur la carte, sans tenir compte des limites des quartiers — un même défens peut en chevaucher plusieurs, ou sortir de l'alpage.</p>
@@ -156,12 +156,12 @@
     <p>Pendant un tracé, le menu de gauche du poste ne répond plus ; quitter un tracé en cours demande confirmation : rien ne se perd par un geste malheureux.</p>
 
     <h3 id="carte-ressource">Dessiner une ressource</h3>
-    <p>La feuille d'outils propose deux façons de dessiner, et on peut passer de l'une à l'autre dans la même ressource :</p>
+    <p>On remplit d'abord la fiche, puis <span class="ui">Dessiner sur la carte</span> l'enregistre et ouvre le dessin. La feuille d'outils propose deux façons de dessiner, et on peut passer de l'une à l'autre dans la même ressource :</p>
     <ul>
         <li><span class="ui">Trait libre</span> — le doigt suit le torrent ou la crête. Chaque passage ajoute un trait ; <span class="ui">Naviguer</span> déplace la carte entre deux.</li>
         <li><span class="ui">Point à point</span> — chaque toucher pose un point, relié au précédent, et glisser déplace la carte. On peut ensuite déplacer un point, en ajouter un sur le trait ou en retirer un ; un trait garde au moins deux points. <span class="ui">Nouveau trait</span> en commence un autre, pour un affluent par exemple.</li>
     </ul>
-    <p>Un trait qui <strong>commence</strong> tout près du bout d'un autre s'y accroche, et les deux restent joints si l'on déplace ce point. <span class="ui">Dernier trait</span>, <span class="ui">Dernier point</span> ou <span class="ui">Dernière correction</span> : le bouton dit ce qu'il va défaire. Seuls les points posés un à un se corrigent : un trait libre s'efface et se refait. <span class="ui">Valider le tracé</span> ouvre la fiche ; tant qu'elle n'est pas enregistrée, rien n'est créé.</p>
+    <p>Un trait qui <strong>commence</strong> tout près du bout d'un autre s'y accroche, et les deux restent joints si l'on déplace ce point. <span class="ui">Dernier trait</span>, <span class="ui">Dernier point</span> ou <span class="ui">Dernière correction</span> : le bouton dit ce qu'il va défaire. Seuls les points posés un à un se corrigent : un trait libre s'efface et se refait. <span class="ui">Valider le tracé</span> l'ajoute à la ressource, et lui donne le quartier où il passe si elle n'en avait pas. Si vous quittez le dessin, la fiche reste, avec le tracé qu'elle avait.</p>
 
     <h3 id="carte-mode">Savoir dans quel mode on est</h3>
     <p>Dès que la carte est dans un mode (tracer un contour, placer un équipement, désigner un point…), un <strong>bandeau d'or</strong> se pose en haut : il dit ce que vous faites, avec la consigne s'il y en a une, et porte un bouton <span class="ui">Quitter</span> (au poste, <span class="ui">Quitter Échap</span>). Les boutons du tiroir et du volet restent à leur place. La ligne de titre, au-dessus, garde le nom de l'écran : <span class="ui">Carte</span>.</p>
