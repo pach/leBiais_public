@@ -133,11 +133,22 @@
     <p>Les <a href="suivi.html#statistiques">statistiques</a> distinguent :</p>
     <ul>
         <li>les <strong>heures de garde</strong> — du début à la fin de chaque session ;</li>
-        <li>les <strong>heures de parcours</strong> — le temps où le troupeau pâture, déduit des événements : du départ de couchade au retour, chôme déduite (le temps en parc compte, le troupeau y pâture encore) ;</li>
+        <li>les <strong>heures de parcours</strong> — le temps où le troupeau est dehors, déduit des événements de la journée (<a href="#heures-parcours">détail ci-dessous</a>) ;</li>
         <li>les <strong>heures de chantier</strong> ;</li>
         <li>le <strong>total réel travaillé</strong> — l'union des gardes et des chantiers : une heure de chantier faite pendant une garde n'est pas comptée deux fois ;</li>
         <li>le <strong>total cumulé</strong> — garde + chantier, simple addition.</li>
     </ul>
+
+    <h3 id="heures-parcours">Les heures de parcours</h3>
+    <p>Le parcours suit le troupeau, pas le berger. Il commence au <span class="ui">Départ couchade</span> ou à la <span class="ui">Sortie de chôme</span>, et s'arrête à la <span class="ui">Chôme</span> ou au <span class="ui">Retour couchade</span>. Entre les deux :</p>
+    <ul>
+        <li>une <strong>mise en parc</strong> ne l'arrête pas : le troupeau y pâture encore ;</li>
+        <li>un <strong>relai au binôme</strong> ne l'arrête pas : un berger passe la main, les brebis restent dehors ;</li>
+        <li><strong>rentrer de garde</strong> ne l'arrête pas non plus. Les événements de toutes les gardes de la journée se lisent à la suite : parti en garde à 7 h avec un départ couchade, rentré à midi en laissant les brebis en libre, reparti à 14 h et rentré à 19 h après un retour couchade à 18 h, cela fait 11 h de parcours.</li>
+    </ul>
+    <p>Un parcours resté ouvert le soir (retour couchade oublié) ne compte pas : corrigez la garde pour le retrouver.</p>
+    <p>Quand <strong>deux bergers</strong> saisissent le même parcours à quelques minutes d'écart, il compte une seule fois dans la somme globale, du départ le plus tôt au retour le plus tard.</p>
+    <p>Dans les heures <strong>par personne</strong>, chacun compte sa part : le parcours pendant ses gardes (deux bergers en garde ensemble comptent chacun ce temps), et le temps où personne n'est en garde revient à celui qui a laissé les brebis dehors en partant le dernier.</p>
     <div class="tip"><p>Pointer au fil de l'eau, c'est ce qui donne des fiches horaires solides en fin de saison — et de quoi discuter chiffres en main en cas de désaccord avec l'employeur.</p></div>
 
     <div class="pager">
